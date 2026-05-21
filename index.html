@@ -1,318 +1,484 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfólio profissional</title>
-    <link rel="stylesheet" href="styles/styles.css">
-    <link rel="shortcut icon" href="images/favicon-32x32.png" type="image/x-icon">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="images/favicon-32x32.png"
+      type="image/x-icon"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script> emailjs.init("oUvv7tc6UdWGqYect"); </script>
-</head>
-<body>
+    <script>
+      emailjs.init("oUvv7tc6UdWGqYect");
+    </script>
+  </head>
+  <body>
     <!-- Header/Navegação -->
     <header>
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="nav-logo">
-                    <a href="#home">Portfólio</a>
-                </div>
-                <div class="nav-menu" id="nav-menu">
-                    <ul class="nav-list">
-                        <li class="nav-item">
-                            <a href="#home" class="nav-link">Início</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#about" class="nav-link">Sobre</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#education" class="nav-link">Educação</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#experience" class="nav-link">Experiência</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#projects" class="nav-link">Projetos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#contact" class="nav-link">Contato</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="hamburger" id="hamburger">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
-            </div>
-        </nav>
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="nav-logo">
+            <a href="#home">Portfólio</a>
+          </div>
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a href="#home" class="nav-link">Início</a>
+              </li>
+              <li class="nav-item">
+                <a href="#about" class="nav-link">Sobre</a>
+              </li>
+              <li class="nav-item">
+                <a href="#education" class="nav-link">Educação</a>
+              </li>
+              <li class="nav-item">
+                <a href="#experience" class="nav-link">Experiência</a>
+              </li>
+              <li class="nav-item">
+                <a href="#projects" class="nav-link">Projetos</a>
+              </li>
+              <li class="nav-item">
+                <a href="#contact" class="nav-link">Contato</a>
+              </li>
+            </ul>
+          </div>
+          <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </nav>
     </header>
 
     <!-- Seção Home/Hero -->
     <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">Olá, eu sou <span class="highlight">Henrick de Lima Borba</span></h1>
-                <p class="hero-subtitle">Desenvolvedor back-end & QA Automation Engineer</p>
-                <p class="hero-description">Minha missão é construir softwares de qualidade, combinando automação de testes e desenvolvimento back-end.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">Ver Projetos</a>
-                    <a href="#contact" class="btn btn-secondary">Entre em Contato</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="image-container">
-                    <div class="glass-card profile-card">
-                        <div class="profile-img">
-                            <img src="images/henrick.jpg" alt="Foto de perfil">
-                        </div>
-                        <div class="profile-info">
-                            <h3>Henrick</h3>
-                            <p>Desenvolvedor back-end</p>
-                            <p>QA Automation Engineer</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Olá, eu sou <span class="highlight">Henrick de Lima Borba</span>
+          </h1>
+          <p class="hero-subtitle">QA Automation Engineer</p>
+          <p class="hero-description">
+            Minha missão é garantir a qualidade de softwares através de testes
+            automatizados, utilizando as melhores práticas de QA.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Ver Projetos</a>
+            <a href="#contact" class="btn btn-secondary">Entre em Contato</a>
+          </div>
         </div>
+        <div class="hero-image">
+          <div class="image-container">
+            <div class="glass-card profile-card">
+              <div class="profile-img">
+                <img src="images/henrick.jpeg" alt="Foto de perfil" />
+              </div>
+              <div class="profile-info">
+                <h3>Henrick</h3>
+                <p>Quality Assurance Júnior</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Seção Sobre -->
     <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">Sobre Mim</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Sou QA Automation Engineer e estou sempre em busca de aprender mais e evoluir na área de tecnologia. Atualmente curso o 4º semestre de Análise e Desenvolvimento de Sistemas e tenho experiência com testes manuais e automatizados, utilizando ferramentas como Postman, Playwright, Cypress, TypeScript e Node.js.</p>
-                    <p>Além da minha experiência em QA, estou em processo de migração para a área de Desenvolvimento Back-end, ampliando minhas habilidades em engenharia de software para criar soluções mais robustas e escaláveis.</p>
-                    <div class="skills">
-                        <h3>Habilidades Principais</h3>
-                        <div class="skills-container">
-                            <div class="skill-item">
-                                <span>JavaScript</span>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-width="90%"></div>
-                                </div>
-                            </div>
-                            <div class="skill-item">
-                                <span>Playwright</span>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-width="80%"></div>
-                                </div>
-                            </div>
-                            <div class="skill-item">
-                                <span>Cypress</span>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-width="85%"></div>
-                                </div>
-                            </div>
-                            <div class="skill-item">
-                                <span>Java</span>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-width="25%"></div>
-                                </div>
-                            </div>
-                            <div class="skill-item">
-                                <span>Node.js</span>
-                                <div class="skill-bar">
-                                    <div class="skill-progress" data-width="70%"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+      <div class="container">
+        <h2 class="section-title">Sobre Mim</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Sou QA Automation Engineer e estou sempre em busca de aprender
+              mais e evoluir na área de tecnologia. Atualmente curso o 5º
+              semestre de Análise e Desenvolvimento de Sistemas e tenho
+              experiência com testes manuais e automatizados, utilizando
+              ferramentas como Postman, Playwright, Cypress, TypeScript e
+              Node.js.
+            </p>
+            <div class="skills">
+              <h3>Habilidades Principais</h3>
+              <div class="skills-container">
+                <div class="skill-item">
+                  <span>JavaScript</span>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="85%"></div>
+                  </div>
                 </div>
+                <div class="skill-item">
+                  <span>Node.js</span>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="70%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <span>Cypress</span>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="85%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <span>Playwright</span>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="80%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <span>Postman</span>
+                  <div class="skill-bar">
+                    <div class="skill-progress" data-width="65%"></div>
+                  </div>
+                </div>
+              </div>
             </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Seção Educação -->
     <section id="education" class="education">
-        <div class="container">
-            <h2 class="section-title">Educação</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-date">2025 (Estudando)</div>
-                    <div class="timeline-content glass-card">
-                        <h3>Certificação ISTQB – CTFL</h3>
-                        <h4>International Software Testing Qualifications Board</h4>
-                        <p>Estudos voltados para fundamentos de testes de software, boas práticas de QA e aplicação de técnicas de teste em diferentes contextos de desenvolvimento.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2024 - 2026 (Cursando)</div>
-                    <div class="timeline-content glass-card">
-                        <h3>Graduação em Análise e Desenvolvimento de Sistemas</h3>
-                        <h4>Centro Universitário de Desenvolvimento do Centro Oeste</h4>
-                        <p>Formação em Análise e Desenvolvimento de Sistemas, com foco em testes automatizados e desenvolvimento Back-end.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2023 (Concluído)</div>
-                    <div class="timeline-content glass-card">
-                        <h3>Ensino Médio</h3>
-                        <h4>Colégio Estadual Jorge Amado</h4>
-                        <p>Formação básica concluída, com foco em disciplinas fundamentais que serviram de base para minha trajetória acadêmica e profissional na área de tecnologia.</p>
-                    </div>
-                </div>
+      <div class="container">
+        <h2 class="section-title">Educação</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">2026 (Estudando)</div>
+            <div class="timeline-content glass-card">
+              <h3>Certificação ISTQB – CTFL</h3>
+              <h4>International Software Testing Qualifications Board</h4>
+              <p>
+                Estudos voltados para fundamentos de testes de software, boas
+                práticas de QA e aplicação de técnicas de teste em diferentes
+                contextos de desenvolvimento.
+              </p>
             </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2024 - 2026 (Cursando)</div>
+            <div class="timeline-content glass-card">
+              <h3>Graduação em Análise e Desenvolvimento de Sistemas</h3>
+              <h4>Centro Universitário de Desenvolvimento do Centro Oeste</h4>
+              <p>
+                Formação em Análise e Desenvolvimento de Sistemas, com foco em
+                testes automatizados e desenvolvimento Back-end.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2023 (Concluído)</div>
+            <div class="timeline-content glass-card">
+              <h3>Ensino Médio</h3>
+              <h4>Colégio Estadual Jorge Amado</h4>
+              <p>
+                Formação básica concluída, com foco em disciplinas fundamentais
+                que serviram de base para minha trajetória acadêmica e
+                profissional na área de tecnologia.
+              </p>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Seção Experiência Profissional -->
     <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title">Experiência Profissional</h2>
-            <div class="experience-grid">
-                <div class="experience-item glass-card">
-                    <div class="experience-header">
-                        <h3>Quality Assurance Júnior</h3>
-                        <span class="experience-date">2025 - Atual</span>
-                    </div>
-                    <h4>CJ Tech</h4>
-                    <p>Atuo com automação de testes para APIs e aplicações Web, utilizando Playwright. Tenho experiência na criação e execução de testes manuais e automatizados, registro de bugs, geração de evidências e apoio ao time de desenvolvimento em metodologias ágeis.</p>
-                    <ul>
-                        <li>Testes Manuais e Automatizados</li>
-                        <li>Testes WEB e API</li>
-                        <li>Geração de evidências</li>
-                    </ul>
-                </div>
+      <div class="container">
+        <h2 class="section-title">Experiência Profissional</h2>
+        <div class="experience-grid">
+          <div class="experience-item glass-card">
+            <div class="experience-header">
+              <h3>Suporte técnico</h3>
+              <span class="experience-date">JUN 2024 - JAN 2025</span>
             </div>
+            <h4>Onitel Telecom</h4>
+            <br />
+            <p>
+              Suporte Técnico e Atendimento ao Cliente, utilizando os sistemas
+              Native, IXC e Opa! para gerenciar solicitações e resolver
+              problemas técnicos. Sou responsável por configurar os equipamentos
+              dos clientes, garantindo que suas conexões estejam estáveis e
+              funcionando corretamente com o foco de oferecer um atendimento de
+              qualidade, proporcionando soluções rápidas e eficazes para
+              qualquer questão relacionada ao serviço de internet.
+            </p>
+
+            <ul>
+              <li>Rede de computadores</li>
+              <li>Atendimento ao cliente</li>
+              <li>Resolução de problemas</li>
+              <li>Suporte técnico</li>
+              <li>Comunicação</li>
+            </ul>
+          </div>
+          <div class="experience-item glass-card">
+            <div class="experience-header">
+              <h3>Junior QA Automation Engineer</h3>
+              <span class="experience-date">JAN 2025 - NOV 2025</span>
+            </div>
+            <h4>Banco Master</h4>
+            <p>
+              Atuei no Banco Master na squad de Cartão Consignado, com foco em
+              qualidade de software para aplicações Web. Fui responsável pela
+              execução de testes manuais e pela manutenção de testes
+              automatizados utilizando Playwright, garantindo a estabilidade e
+              confiabilidade do portal de backoffice.
+            </p>
+
+            <p>
+              Contribuí ativamente nas cerimônias ágeis, trazendo senso crítico
+              para identificação preventiva de falhas, colaborando com o time de
+              desenvolvimento na melhoria contínua do produto. Também atuei no
+              acompanhamento e registro de bugs por meio do Jira, além da
+              geração de evidências e suporte na análise de problemas, sempre
+              visando a entrega de soluções com maior qualidade e eficiência.
+            </p>
+
+            <p>
+              Tive participação na evolução do projeto de automação existente,
+              realizando ajustes, melhorias e garantindo sua sustentação ao
+              longo do tempo.
+            </p>
+            <ul>
+              <li>Testes Manuais e Automatizados</li>
+              <li>Testes WEB e API</li>
+              <li>Geração de evidências</li>
+            </ul>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Seção Projetos Destacados -->
     <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Projetos Destacados</h2>
-            <div class="projects-grid">
-                <div class="project-item glass-card">
-                    <div class="project-image">
-                        <img src="images/BugBank.png" alt="Projeto BugBunk">
-                    </div>
-                    <div class="project-content">
-                        <h3>BugBank QA</h3>
-                        <p>Testes Automatizados com Playwright</p>
-                        <p>Os testes abrangem os principais fluxos de cadastro e login, validando mensagens de erro, regras de negócio e diferentes cenários de uso.</p>
-                        <div class="project-tech">
-                            <span>JavaScript</span>
-                            <span>Playwright</span>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Henrick-Brb/BugBank-QA" target="_blank"><i class="fab fa-github"></i> Código</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-item glass-card">
-                    <div class="project-image">
-                        <img src="images/tatCy.png" alt="Projeto Cypress">
-                    </div>
-                    <div class="project-content">
-                        <h3>Cypress, do Zero à Nuvem</h3>
-                        <p>"Cypress, do Zero à Nuvem" da Escola Talking About Testing.</p>
-                        <p>Integração contínua, comandos customizados, upload de arquivos, simulação de dispositivos móveis e integração com Cypress Cloud.</p>
-                        <div class="project-tech">
-                            <span>JavaScript</span>
-                            <span>Cypress</span>
-                            <span>CI/CD</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Henrick-Brb/cypress-do-zero-a-nuvem" target="_blank"><i class="fab fa-github"></i> Código</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-item glass-card">
-                    <div class="project-image">
-                        <img src="images/API-REST.jpg" alt="Projeto API-REST">
-                    </div>
-                    <div class="project-content">
-                        <h3>API-REST</h3>
-                        <p>API-REST desenvolvida com Node.js para gerenciamento de seleções de times. Permite realizar operações CRUD completas com persistência dos dados em um banco MySQL.</p>
-                        <div class="project-tech">
-                            <span>Node.js</span>
-                            <span>Express</span>
-                            <span>MySQL</span>
-                            <span>JavaScript</span>
-                            <span>Insomnia</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Henrick-Brb/API-REST" target="_blank"><i class="fab fa-github"></i> Código</a>
-                        </div>
-                    </div>
-                </div>
+      <div class="container">
+        <h2 class="section-title">Projetos Destacados</h2>
+        <div class="projects-grid">
+          <div class="project-item glass-card">
+            <div class="project-image">
+              <img src="images/Kanban-Dusky.png" alt="Projeto BugBunk" />
             </div>
+            <div class="project-content">
+              <h3>Kanban-Dusky</h3>
+              <p>Testes automatizados com Cypress</p>
+              <p>
+                Validação de criação, edição e exclusão de listas e tarefas,
+                além de verificação da persistência dos dados após o reload da
+                página para garantir a estabilidade do fluxo de trabalho.
+              </p>
+              <div class="project-tech">
+                <span>JavaScript</span>
+                <span>Cypress</span>
+                <span>Node.js</span>
+                <span>Allure (relatórios)</span>
+                <span>cypress-xpath</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Henrick-Brb/kanban-dusky"
+                  target="_blank"
+                  ><i class="fab fa-github"></i> Código</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-item glass-card">
+            <div class="project-image">
+              <img src="images/BugBank.png" alt="Projeto BugBunk" />
+            </div>
+            <div class="project-content">
+              <h3>BugBank QA</h3>
+              <p>Testes Automatizados com Playwright</p>
+              <p>
+                Os testes abrangem os principais fluxos de cadastro e login,
+                validando mensagens de erro, regras de negócio e diferentes
+                cenários de uso.
+              </p>
+              <div class="project-tech">
+                <span>JavaScript</span>
+                <span>Playwright</span>
+                <span>Node.js</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Henrick-Brb/BugBank-QA"
+                  target="_blank"
+                  ><i class="fab fa-github"></i> Código</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-item glass-card">
+            <div class="project-image">
+              <img src="images/tatCy.png" alt="Projeto Cypress" />
+            </div>
+            <div class="project-content">
+              <h3>Cypress, do Zero à Nuvem</h3>
+              <p>"Cypress, do Zero à Nuvem" da Escola Talking About Testing.</p>
+              <p>
+                Integração contínua, comandos customizados, upload de arquivos,
+                simulação de dispositivos móveis e integração com Cypress Cloud.
+              </p>
+              <div class="project-tech">
+                <span>JavaScript</span>
+                <span>Cypress</span>
+                <span>CI/CD</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Henrick-Brb/cypress-do-zero-a-nuvem"
+                  target="_blank"
+                  ><i class="fab fa-github"></i> Código</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-item glass-card">
+            <div class="project-image">
+              <img src="images/DevFinanceQA.png" alt="Projeto BugBunk" />
+            </div>
+            <div class="project-content">
+              <h3>AutoFinance QA</h3>
+              <p>Testes automatizados com Cypress</p>
+              <p>
+                Testes automatizados para validar funcionalidades da aplicação
+                DevFinance, focando em entradas, saídas e exclusão de
+                transações.
+              </p>
+              <div class="project-tech">
+                <span>JavaScript</span>
+                <span>Cypress ^12.5.0</span>
+                <span>Node.js</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Henrick-Brb/AutoFinanceQA"
+                  target="_blank"
+                  ><i class="fab fa-github"></i> Código</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="project-item glass-card">
+            <div class="project-image">
+              <img src="images/API-REST.jpg" alt="Projeto API-REST" />
+            </div>
+            <div class="project-content">
+              <h3>API-REST</h3>
+              <p>
+                API-REST desenvolvida com Node.js para gerenciamento de seleções
+                de times. Permite realizar operações CRUD completas com
+                persistência dos dados em um banco MySQL.
+              </p>
+              <div class="project-tech">
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MySQL</span>
+                <span>JavaScript</span>
+                <span>Insomnia</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/Henrick-Brb/API-REST"
+                  target="_blank"
+                  ><i class="fab fa-github"></i> Código</a
+                >
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Seção Contato -->
     <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Entre em Contato</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item glass-card">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h3>Email</h3>
-                            <p>Henrickborba11@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item glass-card">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h3>Telefone</h3>
-                            <p>+55 (61) 98651-7657</p>
-                        </div>
-                    </div>
-                    <div class="contact-item glass-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h3>Localização</h3>
-                            <p>Brasília, Brasil</p>
-                        </div>
-                    </div>
-                </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="nome" placeholder="Seu Nome" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" placeholder="Seu Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" id="assunto" placeholder="Assunto" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Sua Mensagem" id="mensagem" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
-                </form>
+      <div class="container">
+        <h2 class="section-title">Entre em Contato</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item glass-card">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h3>Email</h3>
+                <p>Henrickborba11@gmail.com</p>
+              </div>
             </div>
+            <div class="contact-item glass-card">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h3>Telefone</h3>
+                <p>+55 (61) 98651-7657</p>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h3>Localização</h3>
+                <p>Brasília, Brasil</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form">
+            <div class="form-group">
+              <input type="text" id="nome" placeholder="Seu Nome" required />
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Seu Email" required />
+            </div>
+            <div class="form-group">
+              <input type="text" id="assunto" placeholder="Assunto" required />
+            </div>
+            <div class="form-group">
+              <textarea
+                placeholder="Sua Mensagem"
+                id="mensagem"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Enviar Mensagem
+            </button>
+          </form>
         </div>
+      </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-text">
-                    <p>&copy; 2023 Henrick Borba. Todos os direitos reservados.</p>
-                </div>
-                <div class="footer-social">
-                    <a href="https://www.linkedin.com/in/henrick-brb/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/Henrick-Brb" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.instagram.com/henrick_borba/" target="_blank"><i class="fab fa-instagram"></i></a>
-                </div>
-            </div>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-text">
+            <p>&copy; 2026 Henrick Borba. Todos os direitos reservados.</p>
+          </div>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/henrick-brb/" target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="https://github.com/Henrick-Brb" target="_blank"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://www.instagram.com/henrick_borba/" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
         </div>
+      </div>
     </footer>
 
     <!-- Botão Voltar ao Topo -->
     <button id="back-to-top" class="back-to-top">
-        <i class="fas fa-chevron-up"></i>
+      <i class="fas fa-chevron-up"></i>
     </button>
 
     <script src="scripts/script.js"></script>
-</body>
+  </body>
 </html>
